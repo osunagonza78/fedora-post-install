@@ -18,18 +18,18 @@ FEDORA_VERSION=$(rpm -E %fedora 2>/dev/null || echo "41")
 # hash here.
 
 # --- JetBrains IDEs ---
-IDEA_VERSION="2026.2.1"
+IDEA_VERSION="2026.3.0.1"
 IDEA_FILENAME="idea-${IDEA_VERSION}.tar.gz"
 IDEA_URL="https://download.jetbrains.com/idea/${IDEA_FILENAME}"
 IDEA_SHA256_URL="${IDEA_URL}.sha256"
 
-PYCHARM_VERSION="2026.2.1"
+PYCHARM_VERSION="2026.3.0.2"
 PYCHARM_FILENAME="pycharm-${PYCHARM_VERSION}.tar.gz"
 PYCHARM_URL="https://download.jetbrains.com/python/${PYCHARM_FILENAME}"
 PYCHARM_SHA256_URL="${PYCHARM_URL}.sha256"
 
 # --- Gradle ---
-GRADLE_VERSION="8.14.4"
+GRADLE_VERSION="8.14.8"
 GRADLE_FILENAME="gradle-${GRADLE_VERSION}-bin.zip"
 GRADLE_URL="https://services.gradle.org/distributions/${GRADLE_FILENAME}"
 GRADLE_SHA256_URL="${GRADLE_URL}.sha256"
@@ -54,6 +54,6 @@ OMP_THEMES_URL="https://github.com/JanDeDobbeleer/oh-my-posh/releases/latest/dow
 OMP_THEMES_SHA256_URL="${OMP_THEMES_URL}.sha256"
 
 # --- OpenJDK ---
-OPENJDK_FILENAME="openjdk-21+35_linux-x64_bin.tar.gz"
-OPENJDK_URL="https://download.java.net/openjdk/jdk21/ri/${OPENJDK_FILENAME}"
+OPENJDK_FILENAME="openjdk-27+35_linux-x64_bin.tar.gz"
+OPENJDK_URL="https://download.java.net/openjdk/jdk27/ri/${OPENJDK_FILENAME}"
 OPENJDK_SHA256_URL="${OPENJDK_URL}.sha256"
